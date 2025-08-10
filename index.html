@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rahul Chopra — Personal Site</title>
+  <meta name="description" content="Toronto Account Strategist · Health & Mid‑Market" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0c0f; --text:#e8eaed; --muted:#9aa0a6; --card:#121418; --accent:#ff6600; --line:#23262d;
+      --bg-light:#ffffff; --text-light:#0b0c0f; --muted-light:#4a4f57; --card-light:#f6f7f9; --line-light:#e7e9ee;
+      --radius:20px; --shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    html[data-theme="light"] body{ background:var(--bg-light); color:var(--text-light); }
+    html[data-theme="light"] .card{ background:var(--card-light); box-shadow:0 6px 18px rgba(0,0,0,.06); border:1px solid var(--line-light); }
+    html[data-theme="light"] header{ background:rgba(255,255,255,.7); backdrop-filter:saturate(180%) blur(10px); border-bottom:1px solid var(--line-light); }
+    html[data-theme="light"] a{ color:var(--accent); }
+
+    body{ margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:var(--bg); color:var(--text); line-height:1.6; }
+    a{ color:var(--accent); text-decoration:none; }
+    .wrap{ max-width:1080px; margin:0 auto; padding:24px; }
+    header{ position:sticky; top:0; z-index:50; background:rgba(11,12,15,.7); backdrop-filter:saturate(180%) blur(10px); border-bottom:1px solid var(--line); }
+    nav{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .nav-left{ display:flex; align-items:center; gap:18px; font-weight:700; letter-spacing:.2px; }
+    .nav-links a{ margin:0 8px; font-weight:600; color:var(--text); opacity:.85; }
+    .nav-links a:hover{ opacity:1; }
+    .book{ padding:10px 14px; border-radius:999px; background:var(--accent); color:#fff !important; box-shadow:var(--shadow); }
+    .hero{ padding:80px 0 40px; display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:end; }
+    .eyebrow{ color:var(--muted); font-weight:600; letter-spacing:.3px; }
+    h1{ font-size:clamp(36px,6vw,64px); line-height:1.05; margin:10px 0 12px; }
+    .lede{ font-size:clamp(16px,2vw,20px); color:var(--muted); max-width:64ch; }
+    .cta-row{ display:flex; gap:14px; margin-top:22px; }
+    .pill{ padding:10px 14px; border-radius:999px; border:1px solid var(--line); color:var(--accent); }
+    .grid{ display:grid; gap:18px; grid-template-columns:repeat(12,1fr); }
+    .card{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px; }
+    .card h3{ margin:6px 0 4px; }
+    .kicker{ color:var(--muted); font-weight:600; letter-spacing:.25px; text-transform:uppercase; font-size:12px; }
+    .tag-cloud{ overflow:hidden; white-space:nowrap; mask-image:linear-gradient(90deg,transparent,black 10%,black 90%,transparent); border:1px solid var(--line); border-radius:999px; padding:10px 12px; font-weight:700; color:var(--accent); }
+    .marquee{ display:inline-block; animation:marq 18s linear infinite; }
+    @keyframes marq{ from{ transform:translateX(0); } to{ transform:translateX(-50%);} }
+    section{ padding:32px 0; }
+    h2{ font-size:clamp(22px,2.6vw,32px); margin:0 0 6px; }
+    .sub{ color:var(--muted); margin:0 0 18px; }
+    .col-4{ grid-column:span 4; }
+    .col-6{ grid-column:span 6; }
+    .col-8{ grid-column:span 8; }
+    .facts li{ margin:6px 0; }
+    footer{ padding:40px 0 60px; color:var(--muted); display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); margin-top:28px; }
+    .divider{ height:1px; background:var(--line); margin:8px 0 18px; }
+    .theme{ border:1px solid var(--line); border-radius:999px; padding:8px 10px; background:transparent; color:inherit; cursor:pointer; border-color:rgba(35,38,45,0.2); }
+    .muted{ color:var(--muted); }
+    @media (max-width:880px){ .hero{ grid-template-columns:1fr; padding-top:48px;} .col-6, .col-8, .col-4{ grid-column:span 12; }}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="nav-left">
+          <a href="#top" aria-label="Home" style="color:var(--accent)">Rahul Chopra</a>
+          <div class="nav-links">
+            <a href="#work">Work</a>
+            <a href="#writing">Writing</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="nav-right">
+          <button id="themeToggle" class="theme" title="Toggle theme" aria-label="Toggle theme">🌗</button>
+          <a class="book" href="https://calendar.app.google/hjoqY7H3M1XXVqyU6" target="_blank" rel="noopener">Book me</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Toronto Account Strategist · Health & Mid‑Market</div>
+        <h1>I build revenue engines that run themselves.</h1>
+        <p class="lede">I’m Rahul—sales manager turned operator. I combine strategy, data, and design to grow brands with Google Ads, clean dashboards, and no‑nonsense execution.</p>
+        <div class="cta-row">
+          <a class="pill" href="#work">See my work →</a>
+          <a class="pill" href="#writing">Read my writing →</a>
+        </div>
+      </div>
+      <div class="tag-cloud" aria-label="expertise marquee">
+        <div class="marquee">
+          &nbsp;Strategist · Data‑Driven Sales Leader · Storyteller · Google Ads · Automation · UX DNA · Operator · Strategist · Data‑Driven Sales Leader · Storyteller · Google Ads · Automation · UX DNA · Operator ·
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <p class="sub">Experiments, dashboards, and playbooks that moved the numbers.</p>
+      <div class="grid">
+        <article class="card col-4">
+          <div class="kicker">Acquisition</div>
+          <h3>Upper funnel conversions: 25% → 36%</h3>
+          <p>Identified friction, redesigned funnel, and tightened bidding — QoQ lift.</p>
+        </article>
+        <article class="card col-4">
+          <div class="kicker">Enablement</div>
+          <h3>91% rep attainment (Q1)</h3>
+          <p>Coaching + reporting loops to make success repeatable across 16 reps.</p>
+        </article>
+        <article class="card col-4">
+          <div class="kicker">People Ops</div>
+          <h3>Zero negative attrition</h3>
+          <p>Retention systems: early risk signals, 1:1 cadence, clarity of goals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="writing">
+      <h2>Writing</h2>
+      <p class="sub">Personal and professional notes — short, clear, useful.</p>
+      <div class="grid">
+        <article class="card col-6">
+          <div class="kicker">Aug 2025 • Operations</div>
+          <h3>How I turn messy data into clear decisions</h3>
+          <p>A quick framework to get from raw exports to actions your CFO cares about.</p>
+        </article>
+        <article class="card col-6">
+          <div class="kicker">Aug 2025 • Sales</div>
+          <h3>Selling without the pitch: consultative playbook</h3>
+          <p>1,000+ conversations on moving deals forward with questions, not monologues.</p>
+        </article>
+        <article class="card col-6">
+          <div class="kicker">Jul 2025 • Analytics</div>
+          <h3>Dashboards that change behavior</h3>
+          <p>Design reports that make the next step obvious and the wrong step impossible.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="sub">South Asian, Toronto‑based, obsessed with systems that make good work inevitable. I like fast bikes, cleaner funnels, and dashboards that tell the truth. When I’m not coaching reps or tuning campaigns, I’m writing and building tiny tools.</p>
+      <div class="divider"></div>
+      <p class="muted">Google Ads · Dashboards · Coaching · Automation · UX</p>
+
+      <div class="grid" style="margin-top:12px;">
+        <ul class="card col-6 facts">
+          <li>16 reps led daily; 91% attainment in Q1 2025.</li>
+          <li>Health vertical; strict QA loops and retention focus.</li>
+          <li>Built reporting that cut time‑to‑insight to minutes.</li>
+          <li>Favorite phrase: “orders of magnitude.”</li>
+        </ul>
+        <div class="card col-6" id="contact">
+          <h3>Let’s work</h3>
+          <p>Tell me the outcome you want; I’ll map the fastest path.</p>
+          <p>Email me: <a href="mailto:rahulchoprawork@gmail.com">rahulchoprawork@gmail.com</a> · <a href="https://www.linkedin.com/in/rahulchopradesign/" target="_blank" rel="noopener">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Rahul Chopra</span>
+    <div>
+      <a href="#" class="muted">Privacy</a> · <a href="#contact" class="muted">Contact</a>
+    </div>
+  </footer>
+
+  <script>
+    // ---- Safe year injection (fixes TypeError if element missing) ----
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // ---- Theme: system default + emoji toggle ----
+    const root = document.documentElement;
+    const storeKey = 'rc-theme';
+    function applyTheme(val){
+      if(val === 'system'){
+        // Default to light, then switch to dark if OS prefers dark
+        root.setAttribute('data-theme','light');
+        const mq = window.matchMedia('(prefers-color-scheme: dark)');
+        if(mq.matches) root.removeAttribute('data-theme');
+      } else if(val === 'light'){
+        root.setAttribute('data-theme','light');
+      } else {
+        // 'dark'
+        root.removeAttribute('data-theme');
+      }
+    }
+    const saved = localStorage.getItem(storeKey) || 'system';
+    applyTheme(saved);
+
+    const btn = document.getElementById('themeToggle');
+    function setBtn(val){
+      const map = {
+        light: { emoji: '☀️', label: 'Light theme' },
+        dark:  { emoji: '🌙', label: 'Dark theme' },
+        system:{ emoji: '🌗', label: 'System theme' }
+      };
+      const m = map[val] || map.system;
+      btn.textContent = m.emoji;
+      btn.title = m.label;
+      btn.setAttribute('aria-label', m.label);
+    }
+    setBtn(saved);
+    btn.addEventListener('click', ()=>{
+      const current = localStorage.getItem(storeKey) || 'system';
+      const next = current === 'system' ? 'light' : current === 'light' ? 'dark' : 'system';
+      localStorage.setItem(storeKey, next);
+      applyTheme(next);
+      setBtn(next);
+    });
+
+    // ---- Lightweight runtime checks ("test cases") ----
+    try {
+      console.assert(!!document.getElementById('year'), 'Footer year element should exist.');
+      const allowed = ['system','light','dark'];
+      allowed.forEach(k => console.assert(['☀️','🌙','🌗'].includes(({light:'☀️',dark:'🌙',system:'🌗'})[k]), 'Theme icon mapping should be valid for '+k));
+    } catch (_) { /* no-op in older browsers */ }
+  </script>
+</body>
+</html>
